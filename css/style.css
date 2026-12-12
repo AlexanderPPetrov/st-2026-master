@@ -1,0 +1,21 @@
+#hello-div {
+    width: 150px;
+    height: 60px;
+    border-radius: 6px;
+    background-color: blueviolet;
+    color: #fff;
+    padding: 12px;
+}
+
+.amazing-div {
+    width: 200px;
+    height: 40px;
+    background-color: green;
+    color: #fff;
+    border-radius: 6px;
+    padding: 12px;
+}
+
+.not-so-amazing {
+    border-radius: 0;
+}
