@@ -1,6 +1,6 @@
-import { PI, sum } from "./math";
-import * as math from "./math";
-import test from "./test"
+import { PI, sum } from "./math.js";
+import * as math from "./math.js";
+import test from "./test.js"
 
 math.PI
 math.sum(4,5)
